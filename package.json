@@ -1,0 +1,27 @@
+{
+  "name": "seznam-mail-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "MCP server for Seznam Email (IMAP): search, read and save drafts. No sending, no deletion.",
+  "bin": {
+    "seznam-mail-mcp": "src/main.js"
+  },
+  "scripts": {
+    "start": "node src/main.js --stdio",
+    "http": "node src/main.js --http",
+    "test": "node src/main.js --selftest"
+  },
+  "dependencies": {
+    "html-to-text": "^10.0.1",
+    "imapflow": "^2.15.2",
+    "mailparser": "^3.15.16",
+    "nodemailer": "^11.4.1"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "overrides": {
+    "htmlparser2": "^12.0.0"
+  }
+}
